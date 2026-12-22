@@ -1,0 +1,20 @@
+{
+  "name": "boston_logger",
+  "package": "boston-logger",
+  "version": "1.0.0",
+  "title": "مكتبة boston_logger للغة APL",
+  "description": "مكتبة boston_logger للغة APL. كلمات عربية للغة APL تلف حزمة boston_logger.",
+  "entry": "boston_logger_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "boston-logger"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "boston_logger"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-boston_logger"
+}
