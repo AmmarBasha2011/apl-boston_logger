@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة boston_logger للغة APL
 
 مكتبة boston_logger للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `boston_logger`.
